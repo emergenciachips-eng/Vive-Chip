@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { -webkit-text-size-adjust: 100%; }
+body { background: #fff; color: #000; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+
+/* Impresión de la hoja de QR del admin: solo se imprime #qr-sheet */
+@media print {
+  body * { visibility: hidden; }
+  #qr-sheet, #qr-sheet * { visibility: visible; }
+  #qr-sheet { position: absolute; left: 0; top: 0; width: 100%; }
+}
